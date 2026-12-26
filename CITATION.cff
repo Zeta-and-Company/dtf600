@@ -1,5 +1,6 @@
 cff-version: 1.0.1
 message: "If you use this dataset, please cite it as below."
+type: dataset
 authors:
   - family-names: Schöch
     given-names: Christof
