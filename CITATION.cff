@@ -1,0 +1,11 @@
+cff-version: 1.0
+message: "If you use this dataset, please cite it as below."
+authors:
+  - family-names: Schöch
+    given-names: Christof
+    orcid: https://orcid.org/0000-0002-4557-2753
+  - family-names: Du
+    given-names: Keli
+    orcid: https://orcid.org/0000-0001-7800-0682
+title: "600 French Novels in Derived Text Format"
+date-released: 2024-07-03
